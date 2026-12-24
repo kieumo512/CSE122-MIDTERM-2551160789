@@ -28,10 +28,10 @@
         </nav>
     </header>
     <main>
-        <section id="hero" class="text-black">
+        <section id="hero" class="text-white">
             <!-- TODO: Banner, tiêu đề, mô tả, nút liên kết -->
             <div class="container py-4">
-                <h1>Trải nghiệm hương vị cà phê đích thực</h1>
+                <h1 class="fw-bold">Trải nghiệm hương vị cà phê đích thực</h1>
                 <p>Cà phế nguyên chất, đồ uống đặc sắc và không gian ấm cúng.</p>
                 <a class="icon-link btn btn-danger btn-lg " href="#">
                     Khám phá thực đơn
@@ -55,10 +55,10 @@
                                     <img src="assets/images/item-01.jpg" height="250" class="foodimg">
                                 </div>
                                 <h5 class="card-title">Cà phê sữa đá</h5>
-                                <p class="card-text">Đgitậm đà, thơm ngon, đúng vị Việt</p>
+                                <p class="card-text">Đậm đà, thơm ngon, đúng vị Việt.</p>
                                 <div class="prices text-danger "><strong>35.000 ₫</strong></div>
                                 <div class="d-flex ">
-                                    <button class="btn btn-danger flex-fill" onclick="addToCart()">+Thêm vào
+                                    <button class="btn btn-danger flex-fill mt-3" onclick="addToCart()">+Thêm vào
                                         giỏ</button>
                                 </div>
                             </div>
@@ -72,11 +72,11 @@
                                     <img src="assets/images/item-02.jpg" height="250" class="foodimg">
                                 </div>
 
-                                <h5 class="card-title">Matcha Latter</h5>
+                                <h5 class="card-title">Matcha Latte</h5>
                                 <p class="card-text">Vị trà xanh thanh mát, béo nhẹ.</p>
                                 <div class="prices text-danger"><strong>55.000 ₫</strong></div>
                                 <div class="d-flex gap-2">
-                                    <button class="btn btn-danger flex-fill" onclick="addToCart()">+Thêm vào
+                                    <button class="btn btn-danger flex-fill mt-3" onclick="addToCart()">+Thêm vào
                                         giỏ</button>
 
                                 </div>
@@ -92,7 +92,7 @@
                                 <p class="card-text">Mềm mịn, hương vị Ý đặc trưng.</p>
                                 <div class="prices text-danger"><strong>65.000 ₫</strong></div>
                                 <div class="d-flex gap-2">
-                                    <button class="btn btn-danger flex-fill" onclick="addToCart()">+Thêm vào
+                                    <button class="btn btn-danger flex-fill mt-3" onclick="addToCart()">+Thêm vào
                                         giỏ</button>
 
                                 </div>
@@ -101,16 +101,16 @@
 
         </section>
 
-        <div class="container ">
-            <div class="row g-4">
+        <div class="container">
+            <div class="row g-4 ">
                 <section id="cart" class="col-lg-7">
                     <div class="card h-100 p-4">
                         <!-- TODO: Bảng giỏ hàng, tổng tiền và nút thao tác -->
 
-                        <h4 class="text-danger">Giỏ đặt hàng  của bạn</h4>
+                        <h4 class="text-danger fw-bold">Giỏ đặt hàng của bạn</h4>
                         <table class="table  mb-0 align-middle">
 
-                            <tr class="table-active ">
+                            <tr class="table-active fw-bold ">
                                 <td>Món</td>
                                 <td>Đơn giá</td>
                                 <td>Số lượng</td>
@@ -122,15 +122,24 @@
                 <section id="checkout" class="col-lg-5">
                     <!-- TODO: Form thông tin khách hàng -->
                     <div class="card h-100 p-4">
-                        <h4 class="fw-bold">Thông tin đặt hàng</h4>
+                        <h4 class="fw-bold text-danger">Thông tin đặt hàng</h4>
                         <form id="register">
                             <label class="form-label" for="name">Nhập họ và tên *</label>
                             <input id="name" class="form-control text-secondary" placeholder="Nhập họ và tên">
+                            <div id="nameError" class="text-danger small"></div>
+
                             <lable class="form-label" for="email">Email *</lable>
-                            <input id="email" class="form-control" tex-secondary type="email" palceholder="name@example">
+                            <input id="email" class="form-control" tex-secondary type="email"
+                                placeholder="name@example.com">
+                            <div id="emailError" class="text-danger small" type="email"></div>
+
                             <label class="form-label" for="name">Số điện thoại*</label>
-                            <input id="tel" class="form-control text-secondary" placeholder="Nhập 10 chữ số" max-length="10" type="tel">
-                            <button class="btn fill-flex btn-danger text-white mt-3 form-control fw-bold"> Đặt hàng</button>
+                            <input id="tel" class="form-control text-secondary" placeholder="Nhập 10 chữ số"
+                                maxlength="10" type="tel">
+                            <div id="telError" class="text-danger small"></div>
+
+                            <button class="btn fill-flex btn-danger text-white mt-3 form-control fw-bold"> Đặt
+                                hàng</button>
                         </form>
                 </section>
             </div>
