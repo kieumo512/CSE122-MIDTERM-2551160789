@@ -7,7 +7,7 @@
     background-image: url("../assets/images/banner.jpg");
     background-position: center;
     background-size: cover;
-    
+
 }
 .foodimg {
     margin:0 auto;
@@ -19,4 +19,7 @@ footer {
     justify-content: center;
 }
 
-
+h2 {
+    text-decoration-color: brown;
+    text-decoration-thickness: 3px;
+}
