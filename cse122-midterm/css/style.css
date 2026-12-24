@@ -3,8 +3,11 @@
     color:black;
 }
 #hero {
-    background-image: url("assets/images/banner.jpg");
+    min-height: 350px;
+    background-image: url("../assets/images/banner.jpg");
     background-position: center;
+    background-size: cover;
+    
 }
 .foodimg {
     margin:0 auto;
