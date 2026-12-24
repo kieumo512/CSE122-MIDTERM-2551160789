@@ -1,1 +1,19 @@
 /* Bài thi CSE122: viết CSS tại đây. */
+#home {
+    color:black;
+}
+#hero {
+    background-image: url("assets/images/banner.jpg");
+    background-position: center;
+}
+.foodimg {
+    margin:0 auto;
+    width:100%;
+}
+footer {
+    background-color: brown;
+    margin-top: 20px;
+    justify-content: center;
+}
+
+
